@@ -1,0 +1,11 @@
+{
+  "name": "neurasport",
+  "version": "1.0.0",
+  "description": "Plataforma de análisis de estadísticas de básquet argentino (CABB)",
+  "scripts": {
+    "dev": "npx serve .",
+    "build": "echo 'No build step yet — add React/Vite when ready'"
+  },
+  "keywords": ["basketball", "stats", "cabb", "argentina"],
+  "license": "MIT"
+}
