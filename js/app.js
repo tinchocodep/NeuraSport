@@ -121,6 +121,7 @@
     $uploadScreen.style.display = 'none';
     $uploadLoading.classList.remove('show');
     $app.classList.add('on');
+    document.getElementById('header').classList.remove('header--transparent');
     $searchWrap.style.display = '';
     $reupload.style.display = 'flex';
 
